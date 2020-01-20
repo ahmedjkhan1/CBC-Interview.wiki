@@ -171,11 +171,7 @@ colours_set = set(colours_list)
 ```
 
 OVERVIEW
-Type	           Index	Duplicates	Mutable
-list	           integer	stores	        yes
-tuple	           integer	stores	        no
-set	           n/a	        drops	        yes
-dictionary	   key	        n/a	        yes
+
 
 
 SHALLOW COPY VS DEEP COPY
