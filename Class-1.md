@@ -15,13 +15,12 @@ Similar to Bash scripts, but better looking
 
 Shebang lines are necessary
 
-'''c
+```c
 #!/usr/bin/python3
 
 print("Hello World")
 PYTHON SCRIPTS
-'''
-
+```
 PYTHON SCRIPTS
 
 
