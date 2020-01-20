@@ -160,8 +160,39 @@ else:
     print("Unfortunately you're too young to play")
 ```
 
+INDENTATION
+Indentation matters in python
 
+It indicates which lines of code go together
+```c
+#!/usr/bin/python3
+age = input("What's your age?")
+if eval(age) >= 19:
+    print("Welcome to our game!")
+    print("I hope you enjoy!")
+elif eval(age) >= 16:
+    print("welcome to our PG version")
+    print("I hope you enjoy!")
+else:
+    print("Unfortunately you're too young to play")
+```
+Always use 4 spaces
 
+NESTED LOGICAL STATEMENTS
+Indentation can be used to create nested statements
+```c
+#!/usr/bin/python3
+
+answer = input("Do you want to pass?")
+if answer == "yes":
+    answer = input("Are you willing to work hard?")
+    if answer == "yes":
+        print("Well done, you are probably going to do great!")
+    else:
+        print("I have some bad news for you...")
+else:
+    print("There is always next year...") 
+```
 
 
 
