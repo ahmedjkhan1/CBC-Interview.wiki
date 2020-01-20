@@ -172,7 +172,7 @@ colours_set = set(colours_list)
 
 OVERVIEW
 
-
+![overview](https://github.com/ahmedjkhan1/CBC-Interview/blob/master/overview.PNG)
 
 SHALLOW COPY VS DEEP COPY
 Assigning a list, set, or dictionary, to a new variable creates a shallow copy
